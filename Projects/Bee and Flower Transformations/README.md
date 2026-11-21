@@ -58,7 +58,10 @@ During the render loop, the mouse position of the user is recorded each loop. Th
 
 
 
-**(INSERT VIDEO HERE)**
+
+https://github.com/user-attachments/assets/6e43305e-7109-4952-9c61-ff704e3d5890
+
+
 
 
 

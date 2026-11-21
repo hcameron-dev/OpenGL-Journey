@@ -82,6 +82,7 @@ Dependencies
 
 * glfw3.h
 * glfw3native.h
+* GLFW\lib\lib-vc2026
 * khrplatform.h
 * glad.h
 * glad.c

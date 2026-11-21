@@ -8,6 +8,7 @@ Tools used
 
 * GLFW
 * glad
+* glm
 * cmake
 * Git Bash
 * vscode (IDE)

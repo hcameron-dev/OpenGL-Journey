@@ -1,5 +1,5 @@
 #include <glad/glad.h>
-#include <GLFW/glfw3.h>
+#include <GLFW/include/glfw3.h>
 #include <shader.h>
 
 #define STB_IMAGE_IMPLEMENTATION

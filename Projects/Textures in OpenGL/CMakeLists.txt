@@ -27,6 +27,7 @@ target_include_directories(TexturesinOpenGL PUBLIC
     dependencies
     src
     bin
+    GLFW
 )
 
 set_target_properties(TexturesinOpenGL PROPERTIES

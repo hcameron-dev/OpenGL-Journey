@@ -173,8 +173,8 @@ int main()
     }
 
     glDeleteBuffers(1, &VBO);
-    glDeleteBuffers(1, &VAO);
     glDeleteBuffers(1, &EBO);
+    glDeleteVertexArrays(1, &VAO);
     glfwDestroyWindow(window);
     return 0;
 }

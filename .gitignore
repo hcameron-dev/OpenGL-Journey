@@ -8,4 +8,4 @@ build/
 src/config.h 
 
 # Ignoring project file
-Test/
+MainProject/

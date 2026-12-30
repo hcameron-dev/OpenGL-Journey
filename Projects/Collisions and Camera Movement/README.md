@@ -16,7 +16,11 @@ This matrix is used to obtain the camera's position in view space by translating
 
 Additionally, when rotating the camera, euler angles are used. Euler angles consist of yaw, pitch and roll, that essentially rotate the camera/object's axes by certain trigonometric functions.
 
-===== VIDEO OF CAMERA AND MOVEMENT =====
+
+
+https://github.com/user-attachments/assets/22e94ccc-b322-4b3f-ae06-d48bba58d520
+
+
 
 # **Collision system**
 
@@ -44,7 +48,11 @@ $$
 
 The closest point is obtained by clamping the center of the sphere by the box's min and max values. These min and max values are obtained by subtracting the box's center by it's half-extents, which are it's width, height and length divided by 2.
 
-===== VIDEO OF COLLISIONS =====
+
+
+https://github.com/user-attachments/assets/aea5ad43-bf0f-4dea-8f05-d888f6dad704
+
+
 
 # **Additional Information**
 
